@@ -1,1 +1,1 @@
-# FAQ
+[FAQ](https://github.com/cyfdecyf/cow/wiki/FAQ)
